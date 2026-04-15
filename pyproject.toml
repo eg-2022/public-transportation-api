@@ -1,0 +1,9 @@
+[project]
+name = "public-transportation-api"
+version = "0.1.0"
+description = "Public API for public transportation system"
+readme = "README.md"
+requires-python = ">=3.14.3"
+dependencies = [
+    "fastapi[standard]>=0.135.3",
+]
