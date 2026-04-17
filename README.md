@@ -15,10 +15,7 @@
     - [Pasos para usar Swagger UI](#pasos-para-usar-swagger-ui)
     - [Posibles respuestas](#posibles-respuestas)
   - [Hoja de ruta](#hoja-de-ruta)
-    - [Prioridad alta](#prioridad-alta)
-    - [Prioridad media](#prioridad-media)
-    - [Prioridad baja](#prioridad-baja)
-  - [Notas importantes](#notas-importantes)
+  - [Objetivos importantes](#objetivos-importantes)
   - [Contribuciones](#contribuciones)
   - [Hecho con](#hecho-con)
 
@@ -233,7 +230,7 @@ Para comprobar el funcionamiento de la API, se tiene que acceder al endpoint [`/
 
 1. Dar click en uno de los endpoints disponibles, en este ejemplo, daremos click al endpoint `/route/{route_id}`.
 2. Damos click en `Try it out`.
-3. Luego nos dirigmos al campo vacío `rout_id` y agregamos un valor, si es un valor válido deberá devolvernos un código HTTP `200 OK`; de lo contrario, se tiene que devolver un código HTTP `404 NOT FOUND`.
+3. Luego nos dirigmos al campo vacío `route_id` y agregamos un valor, si es un valor válido deberá devolvernos un código HTTP `200 OK`; de lo contrario, se tiene que devolver un código HTTP `404 NOT FOUND`.
 
 Aquí se demuestra un ejemplo gráfico de como comprobar uno de los endpoints de la API, todos los endpoints están documentados para explicar que tienen que devolver:
 
@@ -247,37 +244,36 @@ Aquí se demuestra un ejemplo gráfico de como comprobar uno de los endpoints de
 
 ## Hoja de ruta
 
-Estos son los objetivos de nuestra hoja de ruta que se buscan cumplir, y como equipo, nos reservamos el derecho tanto de agregar como remover objetivos a alcanzar. Por el momento, estos son los objetivos según prioridad.
+Estos son los objetivos generales que buscamos cumplir. Como equipo, nos reservamos el derecho de agregar o remover objetivos según evolucione el proyecto.
 
 > [!NOTE]
-> Las prioridades indican el orden en que se abordarán las tareas, no su nivel de importancia o criticidad dentro del proyecto. Una tarea en prioridad baja puede ser igual de importante, pero se realizará en una etapa posterior.
+> Las prioridades indican el orden en que se abordarán las tareas, no su importancia o criticidad.
 
-### Prioridad alta
 
-- [x] Crear archivo `README.md`
-- [ ] Definir un archivo `Dockerfile` para replicablidad
-- [ ] Conectar a una base de datos
-- [ ] Definir tests unitarios para el proyecto
+**📊 Visualización completa:** [GitHub Projects - Roadmap y Kanban](https://github.com/users/eg-2022/projects/1/views/1)
 
-### Prioridad media
+> [!TIP]
+> El enlace a GitHub Projects es público. Si no puedes acceder, asegúrate de haber iniciado sesión en GitHub.
 
-- [ ] Recopilar problemas comúnes al ejecutar el proyecto, y agregarlos al `README.md`
-- [ ] Crear un repositorio de frontend de prueba
-- [ ] Crear un archivo `docker-compose.yaml` para automatizar despliegue de API y repositorios terceros
+## Objetivos importantes
 
-### Prioridad baja
-- [ ] Sistema de permisos donde permitan específicos usuarios el subir contenido
-- [ ] Sistema de integración y despliegue continua (GitHub actions, pipelines de Jenkins, etc.)
+[![Project Status](https://img.shields.io/badge/Status-Active-brightgreen)](https://github.com/users/eg-2022/projects/1/views/1)
 
-## Notas importantes
+Los objetivos importantes para el proyecto, son los siguientes:
 
-**Abril 15, 2026:** Se está considerando agregar lo más pronto posible un Dockerfile para automatizar el despliegue de la API de una manera bastante fácil, además de un apartado de **problemas comúnes** para facilitar el troubleshooting del proyecton con el testing, ejecución y/o despliegue.
+- [x] Documentación del proyecto
+- [ ] Replicabilidad con Dockerfiles
+- [ ] Tests unitarios para funcionalidades dentro del proyecto
+- [ ] Automatización de despliegue con Docker Compose
+- [ ] Integración y despliegue continuo con GitHub Actions
 
+> [!NOTE]
+> Nos reservamos el derecho de agregar nuevos objetivos, así como de cancelar los antiguos. Por cuestiones de transparencia, si hay algún objetivo que se vaya a abandonar, se tachará en la lista anterior.
 
 ## Contribuciones
 
 > [!IMPORTANT]
-> En caso de cualquier consulta, duda o problema, no dudar de realizar un pull request al proyecto; el colaborador que esté disponible en ese momento responderá a la pull request. _***Como sugerencia,*** se puede enviar el pull request con el formato de un ticket._
+> En caso de cualquier consulta, duda o problema, no dudar de realizar un issue al proyecto; el colaborador que esté disponible en ese momento responderá al issue solicitado. _***Como sugerencia,*** se puede enviar el issue con el formato de un ticket._
 
 ## Hecho con
 
