@@ -11,6 +11,8 @@
     - [Windows + WSL](#windows--wsl)
     - [GNU/Linux](#gnulinux)
   - [Instalación y ejecución del proyecto](#instalación-y-ejecución-del-proyecto)
+    - [Linux / Windows+WSL](#linux--windowswsl)
+    - [Docker (modo desarrollo)](#docker-modo-desarrollo)
   - [Tests](#tests)
     - [Pasos para usar Swagger UI](#pasos-para-usar-swagger-ui)
     - [Posibles respuestas](#posibles-respuestas)
@@ -192,7 +194,9 @@ Para probar la API localmente, se tienen que seguir estos pasos en este orden:
 
 ## Instalación y ejecución del proyecto
 
-A partir de este punto, la instalación es igual tanto para WSL como para una distribución GNU/Linux nativa, así que los siguientes pasos aplica para ambos flujos de trabajo.
+A partir de este punto, la instalación es igual tanto para WSL como para una distribución GNU/Linux nativa, así que los siguientes pasos aplica para ambos flujos de trabajo. Para Docker, el proceso es distinto.
+
+### Linux / Windows+WSL
 
 1. Primero, procederemos a clonar el repositorio del proyecto y acceder a su respectiva carpeta, con el siguiente comando:
  
@@ -209,7 +213,7 @@ A partir de este punto, la instalación es igual tanto para WSL como para una di
     ```
 4. Después de haber instalado el entorno virtual, procedemos a instalar las dependencias del proyecto con el siguiente comando:
     ```bash
-    uv sync
+    uv sync --frozen
     ```
 5. Ahora podremos ejecutar el proyecto con uno de los siguientes comandos:
    ```bash
@@ -219,6 +223,26 @@ A partir de este punto, la instalación es igual tanto para WSL como para una di
     # Accediendo al entorno virtual
     source .venv/bin/activate && fastapi dev
    ```
+
+### Docker (modo desarrollo)
+
+> [!IMPORTANT]
+> En caso de estar en Windows, se debe instalar WSL 2 (en caso de no tenerlo instalado previamente) y Docker Desktop para trabajar con el archivo [`Dockerfile.dev`](/Dockerfile.dev).
+
+1. Primero, procederemos a clonar el repositorio del proyecto y acceder a su respectiva carpeta, con el siguiente comando:
+ 
+    ```bash
+    git clone https://github.com/eg-2022/public-transportation-api.git && cd public-transportation-api/
+    ```
+2. Una vez dentro del repositorio, ejecutamos los siguientes comandos para empezar a programar:
+
+    ```bash
+    # Crear imagen a partir de Dockerfile para desarrollo
+    docker build -f Dockerfile.dev -t public-transportation-api:dev .
+
+    # Ejecutar imagen con un contenedor con recarga automática (hot reload)
+    docker run -p 8000:8000 -v $(pwd):/home/devuser/app public-transportation-api:dev
+    ```
 
 ## Tests
 
